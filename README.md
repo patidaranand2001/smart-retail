@@ -6,6 +6,14 @@ A real-time retail intelligence platform that processes store video to track cus
 
 ---
 
+## 🎯 Live Inference Demo
+
+![Inference — People: 8 tracked across zones with heatmap overlay and movement trails](img/image.png)
+
+> *Real output from the pipeline: **8 people** tracked with persistent IDs, **heatmap blobs** showing dwell areas, **movement trails**, and **zone overlays** (green = Entrance, cyan = Aisle 1, orange = Aisle 2).*
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
